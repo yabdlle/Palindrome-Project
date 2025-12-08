@@ -1,0 +1,4 @@
+Total genome length (bp): 4641652
+Total palindromes:        212742
+Palindromes per base:     0.04583325
+Palindromes per kb:       45.8333
